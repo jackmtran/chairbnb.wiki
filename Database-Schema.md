@@ -51,3 +51,14 @@
 | userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
+
+
+
+## Images
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key |  
+| chairId        | integer   | not null, foreign key | 
+| imgUrl         | varchar   | not null              | 
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
