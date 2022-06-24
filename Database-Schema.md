@@ -13,7 +13,7 @@ Users
 | updatedAt      | timestamp | not null 
 
 
-chairs
+Chairs
 | column name    | data type | details  
 |----------------|-----------|----------
 | id             | integer   | not null 
