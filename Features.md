@@ -12,12 +12,17 @@ ChairBnB, a AirBnB clone, is a website designed for users to rent out chairs in 
 ## 2. Hosting on Heroku
 
 ## 3. Chairs (Spots)
-* Logged in users may post their own chairs up for rent.
-* Logged out users may browse home page chairs, but cannot post their own up for rent.
+* Logged in users can create their chair post to put them up for rent.
+* Logged in users can update/edit their chair posts.
+* Logged in users can delete their chair posts.
+* All users may view available chair posts.
+* Logged out users cannot post their own up for rent.
 
 ## 4. Reviews
-* Logged in users can leave reviews on chairs.
-* Logged out users can read reviews but cannot leave reviews themselves.
+* Logged in users can create/leave reviews on chairs.
+* Logged in users can edit reviews they've written on chairs.
+* Logged in users can delete reviews they've written on chairs.
+* All users can read reviews left on chair posts.
 
 ## 5. Favorites
 * Logged in users can mark their chairs as a favorite, which will be available for viewing in profile.
