@@ -3,23 +3,37 @@
 
 -----
 Users
-| column name    | data type | details  
-|----------------|-----------|----------
-| id             | integer   | not null 
-| username       | varchar   | not null 
-| email          | varchar   | not null 
-| hashedPassword | Integer   | not null 
-| createdAt      | timestamp | not null 
-| updatedAt      | timestamp | not null 
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| username       | varchar   | not null, unique      | 
+| email          | varchar   | not null, unique      | 
+| hashedPassword | Integer   | not null              | 
+| createdAt      | timestamp | not null              | 
+| updatedAt      | timestamp | not null              | 
 
 
 Chairs
-| column name    | data type | details  
-|----------------|-----------|----------
-| id             | integer   | not null 
-| name           | varchar   | not null 
-| price          | integer   | not null 
-| address        | varchar   | not null 
-| address        | varchar   | not null 
-| createdAt      | timestamp | not null 
-| updatedAt      | timestamp | not null 
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| name           | varchar   | not null              | 
+| price          | integer   | not null              | 
+| address        | varchar   | not null              | 
+| city           | varchar   | not null              |
+| state          | varchar   | not null              |
+| userId         | integer   | not null              |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+Reviews
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| userId         | integer   | not null              | 
+| chairId        | integer   | not null              | 
+| title          | varchar   | not null              | 
+| reviewLine     | varchar   | not null              |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
