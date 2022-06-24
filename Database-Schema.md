@@ -2,7 +2,8 @@
 ![chairbnb](https://user-images.githubusercontent.com/99513086/175610748-e342df31-104c-4ed0-9c22-dde11d1ef38e.png)
 
 -----
-Users
+
+## Users
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
@@ -13,7 +14,8 @@ Users
 | updatedAt      | timestamp | not null              | 
 
 
-Chairs
+
+## Chairs
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
@@ -22,18 +24,30 @@ Chairs
 | address        | varchar   | not null              | 
 | city           | varchar   | not null              |
 | state          | varchar   | not null              |
-| userId         | integer   | not null              |
+| userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
 
 
-Reviews
+
+## Reviews
 | column name    | data type | details               | 
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
-| userId         | integer   | not null              | 
-| chairId        | integer   | not null              | 
+| userId         | integer   | not null, foreign key | 
+| chairId        | integer   | not null, foreign key | 
 | title          | varchar   | not null              | 
 | reviewLine     | varchar   | not null              |
+| createdAt      | timestamp | not null              |
+| updatedAt      | timestamp | not null              |
+
+
+
+## Favorites
+| column name    | data type | details               | 
+|----------------|-----------|-----------------------| 
+| id             | integer   | not null, primary key | 
+| chairId        | integer   | not null, foreign key | 
+| userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
