@@ -1,5 +1,7 @@
 
-![chairbnb](https://user-images.githubusercontent.com/99513086/175610748-e342df31-104c-4ed0-9c22-dde11d1ef38e.png)
+![chairbnb](https://user-images.githubusercontent.com/99513086/177062089-f435790d-5896-451f-abd8-c786467eb2a8.png)
+
+
 
 -----
 
@@ -38,27 +40,5 @@
 | chairId        | integer   | not null, foreign key | 
 | title          | varchar   | not null              | 
 | reviewLine     | varchar   | not null              |
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              |
-
-
-
-## Favorites
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key | 
-| chairId        | integer   | not null, foreign key | 
-| userId         | integer   | not null, foreign key | 
-| createdAt      | timestamp | not null              |
-| updatedAt      | timestamp | not null              |
-
-
-
-## Images
-| column name    | data type | details               | 
-|----------------|-----------|-----------------------| 
-| id             | integer   | not null, primary key |  
-| chairId        | integer   | not null, foreign key | 
-| imgUrl         | varchar   | not null              | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
