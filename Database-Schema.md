@@ -26,6 +26,7 @@
 | address        | varchar   | not null              | 
 | city           | varchar   | not null              |
 | state          | varchar   | not null              |
+| url            | varchar   | not null              |
 | userId         | integer   | not null, foreign key | 
 | createdAt      | timestamp | not null              |
 | updatedAt      | timestamp | not null              |
