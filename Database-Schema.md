@@ -22,6 +22,7 @@
 |----------------|-----------|-----------------------| 
 | id             | integer   | not null, primary key | 
 | name           | varchar   | not null              | 
+| description    | varchar   | not null              | 
 | price          | integer   | not null              | 
 | address        | varchar   | not null              | 
 | city           | varchar   | not null              |
