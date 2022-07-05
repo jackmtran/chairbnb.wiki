@@ -22,8 +22,7 @@ ChairBnB, a AirBnB clone, is a website designed for users to rent out chairs in 
 * Logged in users can create/leave reviews on chairs.
 * Logged in users can edit reviews they've written on chairs.
 * Logged in users can delete reviews they've written on chairs.
-* Logged in users may read chair reviews.
-* Logged out users must use the demo login to read reviews.
+* All users may read reviews on chairs.
 
 ## 5. Production README
 * Brief explanation of what the app is and does.
@@ -32,5 +31,5 @@ ChairBnB, a AirBnB clone, is a website designed for users to rent out chairs in 
 * Link to live site
 * Link to Wiki docs
 * Discussion of two features that show off the technical abilities
-* Discussion of both challenges faced and their solutions.
+
 
